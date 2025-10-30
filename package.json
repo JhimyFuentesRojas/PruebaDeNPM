@@ -1,0 +1,25 @@
+{
+  "name": "calculadora-uab-prueba",
+  "version": "1.0.0",
+  "description": "peruba a ver si funciona XD",
+  "keywords": [
+    "useless"
+  ],
+  "license": "MIT",
+  "author": "JFR-UAB",
+  "main": "dist-node/index.js",
+  "browser": "dist-browser/index.js",
+  "homepage": "https://github.com/Desarrollo-Util/useless-calculator",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Desarrollo-Util/useless-calculator"
+  },
+  "scripts": {
+    "build-browser": "tsc src/index.ts --outDir dist-browser --module ES6",
+    "build-node": "tsc src/index.ts --outDir dist-node",
+    "build": "npm run build-browser & npm run build-node"
+  },
+  "devDependencies": {
+    "typescript": "^4.5.4"
+  }
+}
